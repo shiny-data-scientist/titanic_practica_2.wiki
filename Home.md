@@ -39,5 +39,5 @@ Este fichero contiene algunos valores perdidos o erroneos en algunas de sus vari
 - **Cabin**: Variable categórica que indica si el pasajero viajaba o no con cabina.  
 - **Embarked**: Lugar de embarque del pasajero.
 
-Este fichero no contiene valores perdidos o vacíos. Para consultar el procesado del fichero dírigase al [fichero de salida html](https://github.com/shiny-data-scientist/titanic_practica_2/blob/master/R_environment_files/Titanic.html) dónde están todos los pasos detallados y el respectivo código de R.
+Este fichero no contiene valores perdidos o vacíos. Para consultar el procesado del fichero dírigase al [fichero de salida html](https://github.com/shiny-data-scientist/titanic_practica_2/blob/master/R_environment_files/Titanic.html) o [pdf](https://github.com/shiny-data-scientist/titanic_practica_2/blob/master/R_environment_files/Titanic.pdf) dónde están todos los pasos detallados y el respectivo código de R.
 
